@@ -28,7 +28,7 @@
    ```
 2. Создайте файл `.env` в корне проекта и укажите ваш ключ авторизации GigaChat API:
    ```env
-   GIGACHAT_CREDENTIALS=ваш_authorization_key
+   GIGACHAT_CREDENTIALS=authorization_key
    ```
 3. Соберите образ и запустите контейнер:
    ```bash
